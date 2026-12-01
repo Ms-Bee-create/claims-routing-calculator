@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReCLAIMed Filing — Pricing</title>
+<style>
+  :root {
+    --sage: #5E7244;
+    --sage-tint: #E8EDE1;
+    --ink: #2A2F27;
+    --muted: #5B6457;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 40px;
+    font-family: Arial, "Segoe UI", sans-serif;
+    color: var(--ink);
+    background: transparent;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  h1 {
+    color: var(--sage);
+    font-size: 1.7rem;
+    margin: 0 0 12px;
+  }
+  .lede {
+    font-size: 1.02rem;
+    line-height: 1.55;
+    margin: 0 0 14px;
+  }
+  .notice {
+    background: var(--sage-tint);
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    margin: 0 0 32px;
+  }
+  .notice a { color: var(--sage); }
+  h2.section {
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 16px;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  @media (max-width: 760px) {
+    .cards { grid-template-columns: 1fr; }
+  }
+  .card {
+    border: 1px solid #DCE3D5;
+    border-radius: 10px;
+    padding: 20px 18px;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+  }
+  .card h3 {
+    margin: 0 0 4px;
+    font-size: 1.1rem;
+    color: var(--ink);
+  }
+  .card .price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--sage);
+    margin: 0 0 10px;
+  }
+  .card .price small {
+    font-size: 0.85rem;
+    font-weight: normal;
+    color: var(--muted);
+  }
+  .card p {
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 0 0 18px;
+    flex-grow: 1;
+  }
+  .btn {
+    display: block;
+    text-align: center;
+    background: var(--sage);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 11px 16px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+  }
+  .btn:hover { opacity: 0.92; }
+  .fine {
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: var(--muted);
+    margin: 0 0 14px;
+  }
+  .fine strong { color: var(--ink); }
+  .closer {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid #DCE3D5;
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>ReCLAIMed Filing</h1>
+  <p class="lede">Software you run yourself to file insurance claims — electronically through your
+  own Availity mailbox, or on paper that you mail — without paying a per-claim fee to your EHR.
+  Your client and claim data stays on your own computer; it never passes through our servers.</p>
+
+  <div class="notice">
+    This is a separate product from our billing services. Buying or using ReCLAIMed Filing does not
+    engage us to do any billing work on your behalf, and it is not covered by a Business Associate
+    Agreement with us — see the License Terms &amp; Disclaimer for full detail.
+  </div>
+
+  <h2 class="section">Pricing</h2>
+  <div class="cards">
+
+    <div class="card">
+      <h3>Pay as you go</h3>
+      <div class="price">$0.10 <small>per claim</small></div>
+      <p>No monthly fee, no commitment, no minimum. Good if your volume is low or you're just
+      trying this out.</p>
+      <a class="btn" href="https://claims-filing-tool-license-backend.onrender.com/buy/pay_as_you_go">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <h3>Solo Unlimited</h3>
+      <div class="price">$10 <small>/ month</small></div>
+      <p>One provider, unlimited claims. If you're sending more than about 100 claims a month, this
+      is already cheaper than paying per claim — and the price never moves again no matter how
+      busy you get.</p>
+      <a class="btn" href="https://claims-filing-tool-license-backend.onrender.com/buy/solo_unlimited">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <h3>Multi-Provider Unlimited</h3>
+      <div class="price">$40 <small>/ month</small></div>
+      <p>Any number of providers, unlimited claims. Built for billers and practices managing more
+      than one provider's claims in one place — across different practice software, with each
+      provider's data kept completely separate.</p>
+      <a class="btn" href="https://claims-filing-tool-license-backend.onrender.com/buy/multi_provider_unlimited">Buy Now</a>
+    </div>
+
+  </div>
+
+  <p class="fine"><strong>Under 100 claims a month</strong>, pay-as-you-go is cheaper. Past that,
+  unlimited is cheaper, at either tier. There's no tier designed to upsell you before you need it,
+  and no tier that quietly gets more expensive as you grow into it.</p>
+
+  <h2 class="section">What this doesn't include</h2>
+  <p class="fine">Insurance companies that require Availity's own paid tier (roughly a third of
+  them) still need that separate subscription — that's Availity's fee, not ours, and it's the same
+  whether you use this tool or not.</p>
+  <p class="fine">Mailing paper claims isn't included on any tier, including the unlimited ones. If
+  you mail a claim instead of sending it electronically, you'll connect your own Postal Methods
+  account and pay Postal Methods directly for real postage — there's no markup from us, but it's
+  also not covered by your monthly plan. Unlimited means unlimited use of the software, not
+  unlimited postage.</p>
+
+  <div class="closer">
+    <strong>No surprises, on purpose.</strong> These are the only prices. Nothing changes without
+    you choosing it, and nothing shows up on a bill that wasn't already on this page.
+  </div>
+
+</div>
+</body>
+</html>
